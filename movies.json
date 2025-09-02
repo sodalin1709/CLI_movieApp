@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "docter stranger",
+    "director": "stranger",
+    "releaseYear": 2014,
+    "watched": true,
+    "createdAt": "2025-09-01T07:49:20.389Z",
+    "updatedAt": "2025-09-01T07:49:27.781Z"
+  },
+  {
+    "id": 2,
+    "title": "goblin",
+    "director": "korean",
+    "releaseYear": 2022,
+    "watched": false,
+    "createdAt": "2025-09-01T07:50:59.896Z",
+    "updatedAt": "2025-09-01T07:50:59.896Z"
+  }
+]
